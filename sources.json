@@ -1,0 +1,10 @@
+{
+  "jakubkrehel/skills": {
+    "url": "https://github.com/jakubkrehel/skills",
+    "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "license": "MIT",
+    "notice": "upstream/jakubkrehel-skills.LICENSE",
+    "path": "skills",
+    "skills": ["afk", "better-accessibility", "better-colors", "better-interface", "better-layout", "better-motion", "better-typography", "better-ui", "better-writing", "break", "build-design", "explain-interface", "interface-review", "state-machine", "upskill", "variant", "viewport-audit"]
+  }
+}
