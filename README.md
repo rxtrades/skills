@@ -1,17 +1,17 @@
-# quantlab skills
+# Skills
 
 The skills our AI agents use to build and check our products, in one place. They work in Claude Code, Codex, Cursor and other agents that read `SKILL.md` files.
 
 ## Install
 
 ```bash
-npx skills add rxtrades/skills
+npx skills add MadTheVillain/skills
 ```
 
 One skill only:
 
 ```bash
-npx skills add rxtrades/skills --skill better-layout
+npx skills add MadTheVillain/skills --skill better-layout
 ```
 
 ## Skills
